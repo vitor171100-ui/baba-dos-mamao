@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f3f4f6; /* Fundo cinza bem clarinho igual ao da sua foto */
+}
+
+/* O código da barra de rolagem fininha */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@theme {
+  --animate-shine: shine 1.5s ease-in-out infinite;
+}
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 200%;
+  }
+}
+/* Efeito das partículas do Craque da Rodada */
+.particle {
+  position: absolute;
+  background-color: #fbbf24; /* Cor dourada/amarela */
+  border-radius: 50%;
+  animation: floatUp linear infinite;
+  pointer-events: none; /* Para não atrapalhar o mouse no 3D */
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(20px) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-250px) scale(1.2);
+    opacity: 0;
+  }
+}
