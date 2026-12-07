@@ -211,8 +211,8 @@ export default function Diretoria() {
     const hora = formatarHora(partidaAtual.hora_partida);
 
     let texto = partidaAtual.tipo_partida === 'TORNEIO'
-      ? `⭐ CONVOCADOS - CHAMPIONS LEAGUE (3 TIMES) ⭐\nAcompanhe no app: https://babadosmamao.netlify.app/\n${hora} (${dataFormatada})\n\n`
-      : `Lista baba Sábado\nConfirme presença no app: https://babadosmamao.netlify.app/\nQUEM TIVER COM O COLETE 🦺 FAVOR UTILIZAR\n${hora} (${dataFormatada})\n\n`;
+      ? `⭐ CONVOCADOS - CHAMPIONS LEAGUE (3 TIMES) ⭐\nAcompanhe no app: https://baba-dos-mamao.vitor171100.workers.dev/\n${hora} (${dataFormatada})\n\n`
+      : `Lista baba Sábado\nConfirme presença no app: https://baba-dos-mamao.vitor171100.workers.dev/\nQUEM TIVER COM O COLETE 🦺 FAVOR UTILIZAR\n${hora} (${dataFormatada})\n\n`;
 
     texto += `Goleiros:\n`;
     const qtdGoleiros = partidaAtual.tipo_partida === 'TORNEIO' ? Math.max(3, goleiros.length) : 3;

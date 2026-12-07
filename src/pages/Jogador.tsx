@@ -188,8 +188,8 @@ export default function Jogador() {
     const hora = partidaAtual.hora_partida || '';
 
     let texto = partidaAtual.tipo_partida === 'TORNEIO'
-      ? `⭐ LISTA CHAMPIONS LEAGUE (3 TIMES) ⭐\nConfirme presença no app: https://babadosmamao.netlify.app/\n${hora} (${dataFormatada})\n\n`
-      : `Lista baba Sábado\nConfirme presença no app: https://babadosmamao.netlify.app/\nQUEM TIVER COM O COLETE 🦺 FAVOR UTILIZAR\n${hora} (${dataFormatada})\n\n`;
+      ? `⭐ LISTA CHAMPIONS LEAGUE (3 TIMES) ⭐\nConfirme presença no app: https://baba-dos-mamao.vitor171100.workers.dev/\n${hora} (${dataFormatada})\n\n`
+      : `Lista baba Sábado\nConfirme presença no app: https://baba-dos-mamao.vitor171100.workers.dev/\nQUEM TIVER COM O COLETE 🦺 FAVOR UTILIZAR\n${hora} (${dataFormatada})\n\n`;
 
     texto += `Goleiros:\n`;
     for (let i = 0; i < 3; i++) { texto += `- ${goleiros[i] ? goleiros[i].nome : ''}\n`; }
